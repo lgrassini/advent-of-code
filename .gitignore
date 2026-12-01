@@ -1,0 +1,13 @@
+# Advent of Code: don't redistribute puzzle inputs or text
+input.txt
+**/input*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.DS_Store
